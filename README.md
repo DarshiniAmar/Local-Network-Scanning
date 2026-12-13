@@ -1,5 +1,4 @@
-# Home Network Port Scanning
-
+# Local-Network-Scanning
 A small security project where I scanned my own home network with Nmap to find the connected devices, the open ports, and the risks they bring.
 
 > **Privacy note:** IP and MAC addresses are hidden in all files and screenshots. Devices are named by type.
