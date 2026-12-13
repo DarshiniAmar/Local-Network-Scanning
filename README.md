@@ -35,9 +35,9 @@ The phones and the Kali machine have no open ports.
 
 | File | What it contains |
 |---|---|
-| `scan_report_overall.md` | The full scan report in simple words |
-| `open_ports_explained.md` | The open ports and their purpose |
-| `security_risks_and_recommendations.md` | The risk of each open port and how to fix it |
+| `scan report.md` | The full scan report in simple words |
+| `open ports.md` | The open ports and their purpose |
+| `security risks.md` | The risk of each open port and how to fix it |
 
 ## Main findings
 
