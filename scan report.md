@@ -1,9 +1,7 @@
 # Home Network Scan Report
 
 **Tool:** Nmap on Kali Linux
-**Date:** 12 December 2026
 **Network:** My own home network
-**Note:** IP and MAC addresses are hidden.
 
 ## 1. What I did
 
